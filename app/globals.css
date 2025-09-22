@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html, body { @apply bg-coal-900 text-white; }
+.container { @apply max-w-[1200px] mx-auto px-4; }
+a { @apply transition; }
+:focus-visible { outline: 2px solid #7c3eff; outline-offset: 2px; }
+
+/* Custom typography for site titles
+ *
+ * To match the requested aesthetic, all heading elements (h1, h2 and h3)
+ * use the ITC Garamond Std book italic typeface.  If that specific font
+ * isn't available on the client system, the browser falls back to Garamond
+ * or a generic serif font.  We also set a normal weight and italic style
+ * to approximate the “book italic” variant.
+ */
+h1, h2, h3 {
+  font-family: "ITC Garamond Std", "Garamond", serif;
+  font-style: italic;
+  font-weight: 400;
+}
